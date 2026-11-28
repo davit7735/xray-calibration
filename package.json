@@ -1,0 +1,10 @@
+{
+  "name": "xray-calibration",
+  "version": "0.1.0",
+  "description": "Small, dependency-free JavaScript helpers for marker-based calibration of 2D radiographs (circle fitting, magnification, two-height interpolation).",
+  "type": "module",
+  "main": "src/calibration.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "keywords": ["radiograph", "calibration", "magnification", "templating", "orthopaedics", "dicom"]
+}
