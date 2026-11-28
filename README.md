@@ -25,10 +25,12 @@ npm test      # Node.js 18+, no dependencies
 | `magnificationFromGeometry(sid, height)` / `heightFromMagnification(sid, M)` | Point-source geometry |
 | `interpolateMagnification(M1, M2, f)` | Magnification between two marker planes (interpolates 1/M) |
 | `pixelsToMm(px, spacing, M)` | Length in the object plane |
+| `refineBall(img, w, h, guess, opts)` | Sub-pixel circle refinement of a ball in a grayscale image (radial edge profiles, parabolic peak interpolation, robust fit) → `{cx, cy, r, rms, inliers, total}` |
 
 ## Roadmap
 
-- Sub-pixel ball detection from image data (edge fitting).
+- [x] Sub-pixel ball detection from image data (radial edge profiles + robust circle fit; tested on synthetic blurred and noisy images).
+- Validation on real radiographs with a measured phantom.
 - Rigid multi-marker phantom (non-coplanar balls) with a direct linear transformation (DLT) fit and a residual-based quality indicator.
 - A phantom validation protocol and dataset with synthetic projections.
 - DICOM helpers (pixel spacing, source-to-image distance).
